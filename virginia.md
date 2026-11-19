@@ -46,8 +46,8 @@ Last updated: 2026-11-19.*
 - **Apple and Google push services** (once the test server has its push keys; not yet): if you are on call and a
   practice request is offered to you while the app is closed, your phone gets the fixed alert "New help request.
   Open the app." through Apple or Google. They learn that your phone was woken at that time, nothing about the
-  request. If your phone does not acknowledge the offer, one text message with the same words may follow, sent
-  through Amazon Web Services (AWS End User Messaging SMS), which receives your phone number and those fixed words
+  request. If your phone does not acknowledge the offer, one text message, "Rescue Squad: New help request. Open the app.", may follow, sent
+  through Amazon Web Services (AWS End User Messaging SMS), which receives your phone number and that fixed text
   for that purpose and nothing else.
 
 ## Where it is kept, and for how long

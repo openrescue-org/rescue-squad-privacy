@@ -1,7 +1,7 @@
 # Rescue Squad US test build: privacy statement
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: 2026-11-08.*
+Last updated: 2026-11-19.*
 
 **This is a test build. It is not an emergency service, and it never calls 911 for you.** For a real emergency, call
 911 yourself. The emergencies in it are pretend; the locations are real.
@@ -37,6 +37,10 @@ Last updated: 2026-11-08.*
   to testers. Team members running a study can see a tester's one-time sign-in code, to help someone who cannot
   receive the text message; with it they could sign in as that tester.
 - **Apple's app reviewer** may use a test account during review.
+- **Apple TestFlight**, which delivers this build. When you send feedback from TestFlight, your screenshot and comments
+  go to the test team through Apple, and if the app crashes, a crash report does too. Make sure no patient shows in a
+  screenshot. If you were invited by email, the test team sees your name and email address in TestFlight. Apple's own
+  handling of this data is set by Apple's privacy policy.
 - **Nobody else.** No hospital or emergency service receives this data. The app sends nothing to analytics or
   advertising services, and no request details go through Apple's or Google's push services.
 - **Apple and Google push services** (once the test server has its push keys; not yet): if you are on call and a
@@ -63,6 +67,8 @@ Last updated: 2026-11-08.*
 - You can stop sharing in Settings; what you already sent stays until the dates above.
 - You can delete your account in Settings; it removes your name and phone from your account and signs you out.
   Copies on past practice requests are removed at the 30-day point.
+- You can stop text messages by replying STOP to any of them. After that no text from the number you replied to
+  reaches you; the app tells you on the on-call card when alert texts no longer reach you.
 
 ## Contact
 

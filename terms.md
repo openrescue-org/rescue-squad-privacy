@@ -9,9 +9,10 @@ Last updated: 2026-12-16.*
 2. **Who runs it.** Rupesh Silwal.
 3. **Who may test.** People invited by name by the test team. Testing is unpaid.
 4. **Text messages.**
-   - **Sign-in codes:** when you sign in, we text a one-time code to the number you enter, one code each time you ask
-     to sign in, and at most 5 codes per number in 10 minutes.
-   - **Alert texts, responders on call only:** if a practice request is offered to you and your phone does not
+   - **Sign-in codes:** when you sign in, we text a one-time code to the number you enter, one code each time you sign
+     in, and at most 5 codes per number in 10 minutes. No text? Your test coordinator can give you the code.
+   - **Alert texts, only if you turn them on:** responders choose "Text me if I miss an alert" in the app; it is off
+     until you turn it on. Then, while you are on call, if a practice request is offered to you and your phone does not
      respond, one text with the fixed words "Rescue Squad: New help request. Open the app. Replies are not monitored."
      may follow. Never more than one per request, and none while you are off call.
    - Texts come from the toll-free number shown in the message. Message and data rates may apply.

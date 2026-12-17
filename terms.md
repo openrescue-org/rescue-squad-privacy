@@ -1,7 +1,7 @@
 # Rescue Squad US test build: terms of testing
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: 2026-12-16.*
+Last updated: 2026-12-17.*
 
 1. **What this is.** A test build of a community emergency-response app, for invited testers in Virginia. It is **not
    an emergency service** and never calls 911 for you. In a real emergency, call 911 yourself. The emergencies in it

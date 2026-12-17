@@ -1,7 +1,7 @@
 # Rescue Squad US test build: privacy statement
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: [OWNER: date of publication].*
+Last updated: 2026-12-17.*
 
 **This is a test build. It is not an emergency service, and it never calls 911 for you.** For a real emergency, call
 911 yourself. The emergencies in it are pretend; the locations are real.

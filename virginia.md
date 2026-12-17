@@ -1,7 +1,7 @@
 # Rescue Squad US test build: privacy statement
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: 2026-11-19.*
+Last updated: [OWNER: date of publication].*
 
 **This is a test build. It is not an emergency service, and it never calls 911 for you.** For a real emergency, call
 911 yourself. The emergencies in it are pretend; the locations are real.
@@ -34,8 +34,18 @@ Last updated: 2026-11-19.*
 - **If you ask for help without an account**, the phone number you type (if any) is shown to the tester who accepts.
 - **The test team** can read the test server. Team members acting as dispatchers or emergency-department staff see
   every on-call tester's position and the practice requests; these roles are given to named team members only, never
-  to testers. Team members running a study can see a tester's one-time sign-in code, to help someone who cannot
-  receive the text message; with it they could sign in as that tester.
+  to testers.
+- **Your sign-in code.** Today **no text message is sent** for sign-in on this server: sign-in texting is off, so the
+  one-time sign-in code is written to the server's own log, with all but the last four digits of the phone number
+  hidden, and reaches you through the team; anyone who can read that log can see it. **Once sign-in texting is turned
+  on**, the code is texted to the number you enter, through Amazon Web Services (AWS End User Messaging SMS), which
+  receives your phone number and that text for that purpose, and the code is no longer written to the log. **Numbers
+  in the made-up range 555-0100 to 555-0199 are never texted**, now or then: their code is written to the server's log
+  as above, and the team reads it to you. Team members running a study can see a tester's code either way; with it
+  they could sign in as that tester.
+  If the test team invited your own phone number, team members running the study can see the sign-in code waiting for
+  your number, and read it to you only by calling or texting that number back, never to anyone else who asks. A team
+  member's own number, and a number whose invitation was withdrawn, is never shown.
 - **Apple's app reviewer** may use a test account during review.
 - **Apple TestFlight**, which delivers this build. When you send feedback from TestFlight, your screenshot and comments
   go to the test team through Apple, and if the app crashes, a crash report does too. Make sure no patient shows in a
@@ -46,9 +56,13 @@ Last updated: 2026-11-19.*
 - **Apple and Google push services** (once the test server has its push keys; not yet): if you are on call and a
   practice request is offered to you while the app is closed, your phone gets the fixed alert "New help request.
   Open the app." through Apple or Google. They learn that your phone was woken at that time, nothing about the
-  request. If your phone does not acknowledge the offer, one text message, "Rescue Squad: New help request. Open the app.", may follow, sent
-  through Amazon Web Services (AWS End User Messaging SMS), which receives your phone number and that fixed text
-  for that purpose and nothing else.
+  request. If your phone does not acknowledge the offer, one text message, "Rescue Squad: New help request. Open the
+  app. Replies are not monitored.", may follow, but on this test server **only to a phone on the test team's drill
+  list**: any other tester gets no alert text, and with no list no alert text is sent at all. **And only if you turned
+  on "Text me if I miss an alert" in the app**: it is off until you turn it on, and if the server cannot tell whether
+  you turned it on, no text is sent. It is sent through Amazon Web Services (AWS End User Messaging SMS), which
+  receives the phone number and that fixed text for that purpose and nothing else. Nobody reads a reply to it: do not
+  text back for help; in a real emergency, call 911 yourself.
 
 ## Where it is kept, and for how long
 
@@ -56,10 +70,17 @@ Last updated: 2026-11-19.*
   region.
 - Location history from being on call is reduced to 5-minute points after **14 days** and deleted after **30 days**.
   Voice notes are deleted after **14 days**. The access log is kept **30 days**.
+- The server's own log (which holds the sign-in codes written there, above) is not kept for a set number of days: it
+  is rotated by size, and only the newest 50 MB is kept. It is erased with the server.
 - Encrypted backups on the server are deleted after **14 days**.
 - **30 days after a practice request ends, your name and its exact location are removed from it.** Questionnaire
   answers, consent choices, practice triage records and records that a request was offered to your phone are kept, without your name once you
   delete your account, until the server is erased.
+- **An invited phone number** is kept only while its invitation is open: withdrawing the invitation, or deleting your
+  account, removes the number from the invitation record at once; who sent the invitation and when stays until the
+  server is erased. The access log records an invitation or a withdrawal with a one-way code of the number, not the
+  number, for 30 days. Your "Text me if I miss an alert" choice is kept with your account and removed when you delete
+  it.
 - **When US testing ends, the test server and its backups are erased.**
 
 ## Your choices
@@ -67,6 +88,7 @@ Last updated: 2026-11-19.*
 - You can stop sharing in Settings; what you already sent stays until the dates above.
 - You can delete your account in Settings; it removes your name and phone from your account and signs you out.
   Copies on past practice requests are removed at the 30-day point.
+- You can turn alert texts on or off at any time with "Text me if I miss an alert" in the app; it starts off.
 - You can stop text messages by replying STOP to any of them. After that no text from the number you replied to
   reaches you; the app tells you on the on-call card when alert texts no longer reach you.
 

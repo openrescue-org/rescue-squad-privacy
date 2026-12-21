@@ -1,25 +1,25 @@
-# Rescue Squad (beta)
 
-Rescue Squad lets trained community volunteers respond to medical emergencies near them. This TestFlight build is
-a **demonstration**: all data is synthetic, it stays on your phone, and the build has no server.
+# Rescue Squad
 
-**It is not an emergency service and cannot summon help.** In an emergency, call your local emergency number.
+Rescue Squad is a test build of a community emergency-response app, for invited testers in Virginia. It is **not an
+emergency service**: it never calls 911 for you. For a real emergency, call 911 yourself. The emergencies in it are
+pretend.
 
-## What to try
+Operated by **Rupesh Silwal**, a sole proprietor in Virginia.
 
-- Request help with a two-second hold. It opens your phone's dialer for 102, the official emergency number in
-  Nepal; you place the call yourself.
-- Go on call as a volunteer responder, then accept, travel to and resolve a request.
-- Read sourced first-aid guides, browse AED locations and add one, and find volunteers by municipality.
-- Record a voice note for the responder and take a wellbeing self-check.
-- Switch between English and Nepali.
+## Text messages
 
-Please use made-up details only.
+The app sends two kinds of text, only to invited testers:
 
-## Feedback
+- **Sign-in codes:** a one-time code, sent only when you enter your own number on the sign-in screen and ask for one.
+- **Missed-alert texts:** sent only if you turn on "Text me if I miss an alert" on the on-call card, and only when
+  you miss an alert while on call.
 
-Use **Send feedback** in the app, the TestFlight app's feedback option, or email poet-rage-upturned@duck.com.
+No marketing. Message and data rates may apply. Reply **STOP** to stop texts from the number that sent them, **HELP**
+for help.
 
-## Privacy
+## Policies and contact
 
-[Beta privacy statement](./)
+- [Privacy statement](virginia.html)
+- [Terms](terms.html)
+- Contact: silwalr@icloud.com

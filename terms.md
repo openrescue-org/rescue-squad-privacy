@@ -1,7 +1,7 @@
 # Rescue Squad US test build: terms of testing
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: 2026-12-17.*
+Last updated: 2026-12-23.*
 
 1. **What this is.** A test build of a community emergency-response app, for invited testers in Virginia. It is **not
    an emergency service** and never calls 911 for you. In a real emergency, call 911 yourself. The emergencies in it
@@ -31,4 +31,4 @@ Last updated: 2026-12-17.*
    liable for any loss arising from using it. When US testing ends, the test server and its backups are erased. These
    terms are governed by the laws of the Commonwealth of Virginia. We may change these terms; the app tells you when
    they change, and this page shows the date.
-7. **Contact.** The support address on the app's Feedback screen.
+7. **Contact.** silwalr@icloud.com, or the support address on the app's Feedback screen.

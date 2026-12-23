@@ -1,10 +1,13 @@
 # Rescue Squad US test build: privacy statement
 
 *Applies to: the Rescue Squad **US test build** for invited testers in Virginia, distributed through Apple TestFlight.
-Last updated: 2026-12-17.*
+Last updated: 2026-12-23.*
 
 **This is a test build. It is not an emergency service, and it never calls 911 for you.** For a real emergency, call
 911 yourself. The emergencies in it are pretend; the locations are real.
+
+Rescue Squad is operated by Rupesh Silwal, a sole proprietor in Virginia. We do not share mobile numbers or
+text-message consent with third parties for marketing or promotional purposes.
 
 ## What we collect
 
@@ -35,11 +38,11 @@ Last updated: 2026-12-17.*
 - **The test team** can read the test server. Team members acting as dispatchers or emergency-department staff see
   every on-call tester's position and the practice requests; these roles are given to named team members only, never
   to testers.
-- **Your sign-in code.** Today **no text message is sent** for sign-in on this server: sign-in texting is off, so the
-  one-time sign-in code is written to the server's own log, with all but the last four digits of the phone number
-  hidden, and reaches you through the team; anyone who can read that log can see it. **Once sign-in texting is turned
-  on**, the code is texted to the number you enter, through Amazon Web Services (AWS End User Messaging SMS), which
-  receives your phone number and that text for that purpose, and the code is no longer written to the log. **Numbers
+- **Your sign-in code** is sent by text message to the number you enter, through Amazon Web Services (AWS End User
+  Messaging SMS), which receives your phone number and that text only to deliver it. Until text messaging is switched
+  on for this server no text is sent: the code is written to the server's own log, with all but the last four digits of
+  your phone number hidden, and the test team gives it to you; anyone who can read that log can see it. Once texting is
+  on, the code is no longer written to the log. **Numbers
   in the made-up range 555-0100 to 555-0199 are never texted**, now or then: their code is written to the server's log
   as above, and the team reads it to you. Team members running a study can see a tester's code either way; with it
   they could sign in as that tester.
